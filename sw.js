@@ -1,6 +1,6 @@
 // Keeps LiftLog working offline. tool/build_ios_web.sh fills in the version
 // and the file list.
-const CACHE = 'liftlog-ddf680cce89b';
+const CACHE = 'liftlog-4018886c40cb';
 // Exercise animations, kept once seen.
 const MEDIA = 'liftlog-media';
 const FILES = ["./", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/assets/images/liftlog_logo.jpg", "assets/fonts/MaterialIcons-Regular.otf", "assets/fonts/fallback/Roboto-Regular.ttf", "assets/packages/wakelock_plus/assets/no_sleep.js", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "favicon.png", "flutter.js", "flutter_bootstrap.js", "fonts/Nunito-LICENSE.txt", "fonts/Nunito_400Regular.ttf", "fonts/Nunito_600SemiBold.ttf", "fonts/Nunito_700Bold.ttf", "fonts/Nunito_800ExtraBold.ttf", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "icons/apple-touch-icon.png", "index.html", "main.dart.js", "manifest.json", "sqlite3.wasm", "version.json"];
